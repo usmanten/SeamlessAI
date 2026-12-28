@@ -1,5 +1,7 @@
 # SeamlessAI
 
+![SeamlessAI: keep coding when your AI credits run out](.github/social-preview.png)
+
 [![tests](https://github.com/usmanten/SeamlessAI/actions/workflows/test.yml/badge.svg)](https://github.com/usmanten/SeamlessAI/actions/workflows/test.yml)
 ![Node.js 20+](https://img.shields.io/badge/node-%3E%3D20-339933)
 ![zero dependencies](https://img.shields.io/badge/dependencies-0-blue)
